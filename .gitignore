@@ -6,6 +6,9 @@ data/
 !.env.example
 *.sqlite
 *.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
+owner-secret
 .DS_Store
 coverage/
 tmp/
